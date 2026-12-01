@@ -1,0 +1,56 @@
+newmtl water
+Kd 1 1 1
+Ks 0.9 0.9 0.9
+Ns 120
+map_Kd water2.png
+norm ripples.png
+map_Ks water_ks.png
+
+newmtl rock
+Kd 1 1 1
+Ks 0.12 0.12 0.12
+Ns 14
+map_Kd rock2.png
+map_Bump -bm 8 rock2_bump.png
+
+newmtl bush
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 14
+map_Kd bush.png
+map_Bump -bm 4 bush_bump.png
+
+newmtl tuft
+Kd 1 1 1
+Ks 0.1 0.1 0.1
+Ns 20
+map_Kd tuft.png
+
+newmtl bank
+Kd 1 1 1
+Ks 0.03 0.03 0.03
+Ns 4
+map_Kd bank2.png
+map_Bump -bm 3 bank2_bump.png
+
+newmtl pad
+Kd 1 1 1
+Ks 0.6 0.6 0.6
+Ns 60
+map_Kd pad.png
+map_Bump -bm 5 pad_bump.png
+map_Ks pad_ks.png
+
+newmtl petal
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 30
+map_Kd petal.png
+map_Bump -bm 3 petal_bump.png
+
+newmtl centre
+Kd 1 1 1
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd centre.png
+

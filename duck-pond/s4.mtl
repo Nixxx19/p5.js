@@ -1,0 +1,8 @@
+newmtl rubber_duck_toy
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 26
+map_Kd duck_base.jpg
+norm -bm 4 duck_normal.jpg
+map_Ks duck_ks.jpg
+map_Ns duck_ns.jpg

@@ -1,0 +1,47 @@
+newmtl duck_body
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 26
+map_Kd duck_base.jpg
+norm -bm 4 duck_normal.jpg
+map_Ks duck_ks.jpg
+map_Ns duck_ns.jpg
+
+newmtl duck_beak
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 26
+map_Kd duck_base.jpg
+norm -bm 4 duck_normal.jpg
+map_Ks duck_ks.jpg
+map_Ns duck_ns.jpg
+
+newmtl duck_eyes
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 26
+map_Kd duck_base.jpg
+norm -bm 4 duck_normal.jpg
+map_Ks duck_ks.jpg
+map_Ns duck_ns.jpg
+
+newmtl beanie
+Kd 0.92 0.92 0.92
+Ks 0.05 0.05 0.05
+Ns 6
+
+newmtl rib
+Kd 0.92 0.92 0.92
+Ks 0.05 0.05 0.05
+Ns 6
+
+newmtl pompom
+Kd 0.92 0.92 0.92
+Ks 0.05 0.05 0.05
+Ns 6
+
+newmtl scarf
+Kd 0.92 0.92 0.92
+Ks 0.05 0.05 0.05
+Ns 6
+
